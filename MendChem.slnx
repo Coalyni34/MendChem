@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MendChem.Core/MendChem.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MendChem.Core.Tests/MendChem.Core.Tests.csproj" />
+  </Folder>
+</Solution>
