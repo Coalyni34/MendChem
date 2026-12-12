@@ -39,7 +39,7 @@ foreach (var step in chromium.Steps)
 
 # Требования
 
-.NET 10.0 или выше
+- .NET 10.0 или выше
 
 # Сборка и тестирование
 ```text
