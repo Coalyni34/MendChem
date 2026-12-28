@@ -1,6 +1,7 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/MendChem.Core/MendChem.Core.csproj" />
+    <Project Path="src/MendChem.Data.Json/MendChem.Data.Json.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/MendChem.Core.Tests/MendChem.Core.Tests.csproj" />
