@@ -15,11 +15,16 @@
   </ItemGroup>
 
   <ItemGroup>
+    <None Include="../../data/elements.json" CopyToOutputDirectory="PreserveNewest" Link="data/elements.json" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Using Include="Xunit" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\MendChem.Core\MendChem.Core.csproj" />
+    <ProjectReference Include="..\..\src\MendChem.Data.Json\MendChem.Data.Json.csproj" />
   </ItemGroup>
 
 </Project>
