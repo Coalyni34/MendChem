@@ -1,6 +1,5 @@
 using MendChem.Core.ElectronicStructure;
 using MendChem.Data.Json;
-using Xunit;
 
 namespace MendChem.Core.Tests;
 
