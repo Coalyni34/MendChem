@@ -1,0 +1,146 @@
+[
+  {
+    "z": 1,
+    "symbol": "H",
+    "name": "Hydrogen",
+    "category": "Nonmetal",
+    "tabulatedMass": 1.008,
+    "isotopes": [
+      {
+        "neutrons": 0,
+        "exactMass": 1.007825,
+        "naturalAbundance": 0.999885,
+        "isStable": true
+      },
+      {
+        "neutrons": 1,
+        "exactMass": 2.014102,
+        "naturalAbundance": 0.000115,
+        "isStable": true
+      }
+    ],
+    "physicalProperties": {
+      "meltingPoint": 13.99,
+      "boilingPoint": 20.271,
+      "density": 0.0899,
+      "stateAtSTP": "Gas"
+    },
+    "chemicalProperties": {
+      "electronegativity": 2.20,
+      "oxidationStates": [-1, 1],
+      "covalentRadius": 31,
+      "ionizationEnergies": [1312.0]
+    }
+  },
+  {
+    "z": 6,
+    "symbol": "C",
+    "name": "Carbon",
+    "category": "Nonmetal",
+    "tabulatedMass": 12.011,
+    "isotopes": [
+      {
+        "neutrons": 6,
+        "exactMass": 12.0,
+        "naturalAbundance": 0.9893,
+        "isStable": true
+      },
+      {
+        "neutrons": 7,
+        "exactMass": 13.003355,
+        "naturalAbundance": 0.0107,
+        "isStable": true
+      }
+    ],
+    "physicalProperties": {
+      "meltingPoint": 3823.0,
+      "boilingPoint": 4098.0,
+      "density": 2267.0,
+      "stateAtSTP": "Solid"
+    },
+    "chemicalProperties": {
+      "electronegativity": 2.55,
+      "oxidationStates": [-4, -3, -2, -1, 0, 1, 2, 3, 4],
+      "covalentRadius": 76,
+      "ionizationEnergies": [1086.5, 2352.6, 4620.5, 6222.7]
+    }
+  },
+  {
+    "z": 24,
+    "symbol": "Cr",
+    "name": "Chromium",
+    "category": "TransitionMetal",
+    "tabulatedMass": 51.9961,
+    "isotopes": [
+      {
+        "neutrons": 26,
+        "exactMass": 49.946041,
+        "naturalAbundance": 0.04345,
+        "isStable": true
+      },
+      {
+        "neutrons": 28,
+        "exactMass": 51.940507,
+        "naturalAbundance": 0.83789,
+        "isStable": true
+      },
+      {
+        "neutrons": 29,
+        "exactMass": 52.940649,
+        "naturalAbundance": 0.09501,
+        "isStable": true
+      },
+      {
+        "neutrons": 30,
+        "exactMass": 53.938880,
+        "naturalAbundance": 0.02365,
+        "isStable": true
+      }
+    ],
+    "physicalProperties": {
+      "meltingPoint": 2180.0,
+      "boilingPoint": 2944.0,
+      "density": 7190.0,
+      "stateAtSTP": "Solid"
+    },
+    "chemicalProperties": {
+      "electronegativity": 1.66,
+      "oxidationStates": [-2, -1, 0, 1, 2, 3, 4, 5, 6],
+      "covalentRadius": 139,
+      "ionizationEnergies": [652.9, 1590.6, 2987.0, 4743.0, 6702.0, 8744.9]
+    }
+  },
+  {
+    "z": 29,
+    "symbol": "Cu",
+    "name": "Copper",
+    "category": "TransitionMetal",
+    "tabulatedMass": 63.546,
+    "isotopes": [
+      {
+        "neutrons": 34,
+        "exactMass": 62.929598,
+        "naturalAbundance": 0.6915,
+        "isStable": true
+      },
+      {
+        "neutrons": 36,
+        "exactMass": 64.927790,
+        "naturalAbundance": 0.3085,
+        "isStable": true
+      }
+    ],
+    "physicalProperties": {
+      "meltingPoint": 1357.77,
+      "boilingPoint": 2835.0,
+      "density": 8960.0,
+      "stateAtSTP": "Solid"
+    },
+    "chemicalProperties": {
+      "electronegativity": 1.90,
+      "oxidationStates": [1, 2, 3, 4],
+      "covalentRadius": 132,
+      "ionizationEnergies": [745.5, 1957.9, 3555.0, 5536.0]
+    }
+  }
+]
